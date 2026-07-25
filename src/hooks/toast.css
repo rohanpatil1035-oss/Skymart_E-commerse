@@ -1,0 +1,22 @@
+.custom-toast {
+  background: #1d1d1d !important;
+  border: 1px solid #333 !important;
+  border-radius: 16px !important;
+  min-height: 52px;
+  width: 260px;
+  color: white;
+  box-shadow: 0 15px 40px rgba(0,0,0,.45);
+}
+
+.custom-toast-body {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.Toastify__toast-icon {
+  width: 28px;
+}
+
+/* .Toastify__toast-icon svg {
+  fill: #ff4d4f;
+} */

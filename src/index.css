@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: "font1";
+    src: url('./assets/fonts/8vIH7w4qzmVxm2BL9A.woff2') format("woff2");
+}
+
+@font-face {
+    font-family: "font2";
+    src: url("./assets/fonts/rP2Hp2ywxg089UriCZOIHQ.woff2") format("woff2");
+}
+
+@theme {
+  --font-font1: "font1", sans-serif;
+  --font-font2: "font2", sans-serif;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.4s ease-out;
+}
+
