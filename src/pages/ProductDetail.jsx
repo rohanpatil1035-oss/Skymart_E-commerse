@@ -40,7 +40,7 @@ const ProductDetail = () => {
       setSelectedImage(0);
 
       const res = await axios.get(
-        `https://api.escuelajs.co/api/v1/products/${id}`
+        `https://dummyjson.com/products/${id}`
       );
 
       setProduct(res.data);
@@ -90,14 +90,14 @@ const ProductDetail = () => {
   }
 
   const images = product.images || [];
-  const categoryName = product.category?.name || "Product";
+  const categoryName = product.category || "Product";
   const rating = 4.5;
   const reviews = 85;
 
   const relatedProducts = productsData
     .filter(
       (item) =>
-        item?.category?.name === product?.category?.name &&
+        item.category === product.category &&
         String(item.id) !== String(product.id)
     )
     .slice(0, 5)
@@ -470,7 +470,7 @@ const ProductDetail = () => {
                 >
                   <div className="bg-white h-[180px] p-4 relative">
                     <span className="absolute top-3 left-3 z-10 bg-gray-500 text-white px-2 py-1 rounded-full text-[9px]">
-                      {item.category?.name || "Product"}
+                      {item.category || "Product"}
                     </span>
 
                     {item.images?.[0] ? (
@@ -488,7 +488,7 @@ const ProductDetail = () => {
 
                   <div className="p-4">
                     <p className="text-[10px] text-gray-600 mb-2">
-                      {item.category?.name || "Product"}
+                      {item.category || "Product"}
                     </p>
 
                     <h3 className="text-sm font-semibold leading-5 h-10 overflow-hidden">

@@ -11,7 +11,7 @@ import {
   Award,
   ArrowRight,
 } from "lucide-react";
-import { Navigate, useNavigate } from "react-router";
+import { Navigate, Outlet, useNavigate } from "react-router";
 
 const About = () => {
   let navigate = useNavigate()
@@ -94,6 +94,7 @@ const About = () => {
 
   return (
     <div>
+      <Outlet/>
       <div className="min-h-screen bg-[#0A0A0A] text-white font-sans selection:bg-[#D4FF00] selection:text-black">
         {/* Hero Section */}
         <section className="pt-24 pb-16 px-8 text-center relative overflow-hidden">
@@ -245,7 +246,10 @@ const About = () => {
               <p className="hover:text-white transition-colors">
                 Terms of Service
               </p>
-              <p className="hover:text-white transition-colors">
+              <p onClick={()=>{
+                navigate('/main/contact')
+                
+              }} className="hover:text-white transition-colors">
                 Contact
               </p>
             </div>

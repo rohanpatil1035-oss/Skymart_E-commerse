@@ -10,7 +10,7 @@ import ShopingPage from "../pages/ShopingPage";
 import MainLayout from "../layouts/MainLayout";
 import AuthLayout from "../layouts/AuthLayout";
 import ProductDetail from "../pages/ProductDetail";
-
+import Contact from "../pages/Contact";
 const AppRoutes = () => {
   const router = createBrowserRouter([
     {
@@ -56,9 +56,13 @@ const AppRoutes = () => {
               element: <ShopingPage />,
             },
             {
-              path:'products/:id',
-              element:<ProductDetail/>
-            }
+              path: "contact",
+              element: <Contact />,
+            },
+            {
+              path: "products/:id",
+              element: <ProductDetail />,
+            },
           ],
         },
       ],

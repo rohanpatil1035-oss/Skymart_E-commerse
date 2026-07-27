@@ -16,7 +16,7 @@ const Register = () => {
   } = useAuth();
 
   return (
-    <div className="h-screen bg-[#0A0A0A] text-white flex items-center justify-center p-8 font-sans relative overflow-hidden">
+    <div className="min-h-screen bg-[#0A0A0A] text-white flex items-center justify-center p-4 sm:p-8 font-sans relative overflow-hidden">
       {/* Subtle background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#D4FF00]/5 blur-[120px]" />
 
@@ -26,16 +26,16 @@ const Register = () => {
           <div className="bg-[#D4FF00] p-2 rounded-xl">
             <Zap className="w-5 h-5 text-black fill-black" />
           </div>
-          <span className="text-2xl font-font1 font-bold tracking-tight">
+          <span className="text-xl sm:text-2xl font-font1 font-bold tracking-tight">
             Sky<span className="text-[#D4FF00]">Mart</span>
           </span>
         </div>
 
         {/* Register Card */}
-        <div className="p-10 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-xl">
-          <div className="mb-10">
-            <h2 className="text-2xl font-bold mb-1">Create account</h2>
-            <p className="text-gray-500 text-[15px]">
+        <div className="p-6 sm:p-10 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-xl">
+          <div className="mb-7 sm:mb-10">
+            <h2 className="text-xl sm:text-2xl font-bold mb-1">Create account</h2>
+            <p className="text-gray-500 text-sm sm:text-[15px]">
               Join SkyMart and start shopping
             </p>
           </div>
@@ -115,7 +115,7 @@ const Register = () => {
             </button>
           </form>
 
-          <p className="text-center mt-8 text-gray-500">
+          <p className="text-center mt-8 text-gray-500 text-sm sm:text-base">
             Already have an account?{" "}
             <button
               onClick={() => {
